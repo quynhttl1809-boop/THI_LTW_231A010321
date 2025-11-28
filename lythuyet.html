@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trả lời Lý thuyết - Đề 03</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .theory-section {
+            background: #fff; 
+            padding: 25px; 
+            margin-bottom: 30px; 
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+            text-align: left;
+        }
+        .theory-section h2 {
+            border-bottom: 2px solid #333; 
+            padding-bottom: 10px; 
+            margin-bottom: 20px; 
+            color: #2c3e50;
+        }
+        .compare-table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin: 20px 0; 
+        }
+        .compare-table th, .compare-table td { 
+            border: 1px solid #ddd; 
+            padding: 12px; 
+            text-align: left; 
+        }
+        .compare-table th { 
+            background-color: #f2f2f2; 
+            font-weight: bold; 
+        }
+        pre {
+            background: #2d2d2d; 
+            color: #ccc; 
+            padding: 15px; 
+            border-radius: 5px;
+            overflow-x: auto; 
+            font-family: 'Consolas', 'Monaco', monospace;
+        }
+        code { 
+            color: #66d9ef; 
+            font-family: inherit;
+        }
+        .nav-links { margin-bottom: 20px; }
+        .nav-links a { 
+            margin: 0 10px; 
+            text-decoration: none; 
+            color: #333; 
+            font-weight: bold; 
+        }
+        .nav-links a:hover { color: #e67e22; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav-links">
+            <a href="index.html">← Trang chủ</a> | 
+            <a href="bai01.html">Bài 01 (Booking)</a> | 
+            <a href="bai02.html">Bài 02 (Todo)</a>
+        </div>
+
+        <h1>BÀI LÀM LÝ THUYẾT & TƯ DUY</h1>
+
+        <div class="theory-section">
+            <h2>Câu 1: Phân biệt display: none, visibility: hidden và opacity: 0</h2>
+            <table class="compare-table">
+                <thead>
+                    <tr>
+                        <th>Thuộc tính</th>
+                        <th>Hiển thị</th>
+                        <th>Chiếm chỗ (Layout)</th>
+                        <th>Tương tác (Click/Hover)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>display: none</strong></td>
+                        <td>Không</td>
+                        <td><strong>Không</strong></td>
+                        <td>Không</td>
+                    </tr>
+                    <tr>
+                        <td><strong>visibility: hidden</strong></td>
+                        <td>Không</td>
+                        <td><strong>Có</strong></td>
+                        <td>Không</td>
+                    </tr>
+                    <tr>
+                        <td><strong>opacity: 0</strong></td>
+                        <td>Không (Trong suốt)</td>
+                        <td><strong>Có</strong></td>
+                        <td><strong>Có</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="theory-section">
+            <h2>Câu 2: Trỏ Domain (Nameserver vs A Record)</h2>
+            <p><strong>Trỏ qua Nameserver (NS):</strong> Thay đổi máy chủ quản lý DNS. Quá trình đồng bộ (propagation) chậm, thường 6-24h.</p>
+            <p><strong>Trỏ qua A Record:</strong> Giữ nguyên DNS manager, chỉ trỏ trực tiếp IP. Cập nhật nhanh hơn (phụ thuộc vào TTL), thường chỉ mất vài phút.</p>
+            <p>→ A Record cập nhật nhanh hơn.</p>
+        </div>
+
+        <div class="theory-section">
+            <h2>Câu 3: Viết lại hàm JS sử dụng Async/Await</h2>
+            <pre><code>
+async function getData() {
+    try {
+        const res = await fetch('https://api.example.com/data');
+
+        if (!res.ok) {
+            throw new Error(`HTTP error! status: ${res.status}`);
+        }
+
+        const data = await res.json();
+        
+        console.log(data);
+
+    } catch (err) {
+        console.error('Đã xảy ra lỗi:', err);
+    }
+}
+            </code></pre>
+        </div>
+    </div>
+</body>
+</html>

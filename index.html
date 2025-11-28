@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ - Đề Số 03</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .home-container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 30px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .avatar-lg {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #2ecc71; 
+            margin-bottom: 20px;
+        }
+        .nav-menu {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        .nav-menu a {
+            padding: 15px;
+            background-color: #3498db; 
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .nav-menu a:hover {
+            background-color: #2980b9;
+        }
+        hr {
+            margin: 25px 0;
+            border: 0;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+    <div class="container home-container">
+        <h1>BÀI THI KẾT THÚC HỌC PHẦN</h1>
+        <h2>ỨNG DỤNG ĐẶT VÉ XEM PHIM (BOOKING SYSTEM)</h2>
+
+        <img src="avatar.jpg" alt="Ảnh chân dung sinh viên" class="avatar-lg">
+        
+        <p style="font-size: 1.2em;">
+            <strong>Họ và Tên:</strong> Lê Thị Thúy Quỳnh <br>
+            <strong>MSSV:</strong> 231A010321
+        </p>
+
+        <hr>
+
+        <h3>MENU BÀI LÀM</h3>
+        <div class="nav-menu">
+            <a href="lythuyet.html">📜 Phần A: Lý Thuyết & Tư Duy</a>
+            <a href="bai01.html">🎬 Phần B.1: Booking System (Màn hình chọn ghế)</a>
+            <a href="bai02.html">✅ Phần B.2: Todo Matrix (Ma trận Eisenhower)</a>
+        </div>
+    </div>
+</body>
+</html>

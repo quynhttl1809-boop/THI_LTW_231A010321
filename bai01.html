@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 01 - Booking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rạp Chiếu Phim LTW</h1>
+        
+        <div class="screen">MÀN HÌNH</div>
+
+        <div class="legend">
+            <span class="seat">Thường (50k)</span>
+            <span class="seat vip">VIP (80k)</span>
+            <span class="seat sweetbox">Sweetbox (150k)</span>
+            <span class="seat sold">Đã bán</span>
+            <span class="seat selected">Đang chọn</span>
+        </div>
+
+        <div class="cinema-container" id="cinema-grid"></div>
+
+        <div class="booking-info">
+            <p>Số ghế chọn: <span id="count">0</span></p>
+            <p>Tổng tiền: <span id="total">0</span> VNĐ</p>
+            <button id="btn-checkout">Thanh toán</button>
+        </div>
+    </div>
+
+    <div id="modal-payment" class="modal hidden">
+        <div class="modal-content">
+            <h2>Xác nhận đặt vé</h2>
+            <div id="ticket-details"></div>
+            <button id="btn-close-modal">Đóng</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        initBookingSystem(); 
+    </script>
+</body>
+</html>

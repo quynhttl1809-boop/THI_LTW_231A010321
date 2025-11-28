@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 02 - Todo Matrix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="todo-container">
+        <aside class="profile-section">
+            <img src="avatar.jpg" alt="Avatar" class="avatar">
+            <h2>Lê Thị Thúy Quỳnh</h2>
+            <p>MSSV: <span id="mssv-display"></span></p> 
+        </aside>
+
+        <main class="matrix-board">
+            <div class="input-group">
+                <input type="text" id="task-name" placeholder="Nhập tên công việc...">
+                <select id="task-priority">
+                    <option value="1">1. Quan trọng & Khẩn cấp</option>
+                    <option value="2">2. Quan trọng - Không khẩn</option>
+                    <option value="3">3. Không quan trọng - Khẩn</option>
+                    <option value="4">4. Không quan trọng - Không khẩn</option>
+                </select>
+                <button onclick="addTask()">Thêm Task</button>
+            </div>
+
+            <div class="matrix-grid">
+                <div class="quadrant q1" id="list-1"><h3>Q1: Do First (Quan trọng & Khẩn cấp)</h3></div>
+                <div class="quadrant q2" id="list-2"><h3>Q2: Schedule (Quan trọng - Không Khẩn)</h3></div>
+                <div class="quadrant q3" id="list-3"><h3>Q3: Delegate (Không Quan trọng - Khẩn)</h3></div>
+                <div class="quadrant q4" id="list-4"><h3>Q4: Don't Do (Không Quan trọng - Không Khẩn)</h3></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        initTodoMatrix();
+    </script>
+</body>
+</html>
